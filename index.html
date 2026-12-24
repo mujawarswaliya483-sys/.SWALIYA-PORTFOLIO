@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Explore the portfolio of Swaliya Sajid Mujawar, a Computer Science Engineering student interested in full-stack development, React, AI-assisted applications and practical software engineering."
+  />
+  <meta property="og:title" content="Swaliya Sajid Mujawar | Full-Stack Developer" />
+  <meta
+    property="og:description"
+    content="Second-year Computer Science & Engineering student at D.K.T.E. building practical full-stack web applications and exploring AI-enabled software."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f472b6'/%3E%3Cstop offset='100%25' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%231b1233'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='url(%23g)' font-family='system-ui,sans-serif' font-size='32' font-weight='800'%3ES%3C/text%3E%3C/svg%3E"
+  />
+  <title>Swaliya Sajid Mujawar | Full-Stack Developer</title>
+  <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Swaliya<span>.</span></a>
+
+      <button
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#patents">Patents</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <button type="button" class="nav-resume-btn" id="nav-resume-btn" data-resume-trigger>
+              Resume
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="hero"
+      aria-label="Interactive dreamy sky portfolio hero featuring Swaliya"
+    >
+      <!-- Full-screen sky background layers (day & cursor-revealed night) -->
+      <div class="hero-bg hero-bg-light" aria-hidden="true"></div>
+      <div class="hero-bg hero-bg-dark" aria-hidden="true"></div>
+
+      <!-- Subtle atmospheric cloud wisps, light trails & moon portal halo -->
+      <div class="hero-clouds" aria-hidden="true">
+        <div class="hero-cloud hero-cloud-left"></div>
+        <div class="hero-cloud hero-cloud-right"></div>
+        <div class="hero-moon-halo"></div>
+        <svg class="hero-light-trails" viewBox="0 0 1440 800" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="heroTrailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0" />
+              <stop offset="50%" stop-color="#fbcfe8" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#93c5fd" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path
+            class="hero-trail-path"
+            d="M-60,540 C280,380 540,610 860,420 C1120,260 1280,360 1500,250"
+            fill="none"
+            stroke="url(#heroTrailGrad)"
+            stroke-width="1.5"
+          />
+        </svg>
+      </div>
+
+      <!-- Interactive twinkling stars & luminous particles canvas -->
+      <canvas id="hero-particles" class="hero-particles" aria-hidden="true"></canvas>
+
+      <!-- 2.5D Interactive Stage -->
+      <div class="hero-stage">
+        <!-- Top-Center: Floating Main Introduction (no large card) -->
+        <header class="hero-intro-top">
+          <span class="hero-intro-tag">ASPIRING FULL-STACK DEVELOPER · AI-ENABLED APPLICATIONS</span>
+          <h1 class="hero-intro-title">
+            Building Practical Software. <span>Exploring AI.</span> Solving Real Problems.
+          </h1>
+          <p class="hero-intro-role">Swaliya Sajid Mujawar · B.Tech CSE Student (D.K.T.E.)</p>
+          <p class="hero-intro-desc">
+            I'm Swaliya, a Computer Science Engineering student passionate about full-stack
+            development and AI-enabled applications. I enjoy transforming ideas into practical
+            digital experiences while continuously strengthening my engineering skills.
+          </p>
+          <div class="hero-intro-actions">
+            <a href="#projects" class="hero-cta-primary">
+              <span>Explore My Projects</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <button type="button" class="hero-cta-secondary" id="hero-resume-btn" data-resume-trigger>
+              <span>Download Resume</span>
+            </button>
+          </div>
+          <div class="hero-profile-links" aria-label="Direct profile links">
+            <a
+              href="https://github.com/mujawarswaliya483-sys"
+              id="hero-github-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/in/swaliya-mujawar-218519389"
+              id="hero-linkedin-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+            <a href="mailto:mujawarswaliya483@gmail.com" id="hero-email-link">Email</a>
+          </div>
+          <p id="resume-feedback" class="hero-resume-feedback" role="status" aria-live="polite"></p>
+        </header>
+
+        <!-- Left side: Secondary floating developer cards -->
+        <div class="hero-decor hero-decor-left" aria-hidden="true">
+          <div class="glass-card glass-badge" data-depth="22">
+            <span class="glass-dot"></span>
+            <span class="code-symbol">&lt;/&gt;</span>
+            <span class="glass-label">D.K.T.E. · CSE '29</span>
+          </div>
+
+          <div class="glass-card glass-snippet" data-depth="28">
+            <div class="glass-snippet-header">
+              <span class="code-symbol">{ SWALIYA MUJAWAR }</span>
+            </div>
+            <pre class="glass-code"><code><span class="tok-key">focus</span>: <span class="tok-str">"full-stack"</span>,
+<span class="tok-key">goal</span>:  <span class="tok-str">"SWE intern"</span></code></pre>
+          </div>
+        </div>
+
+        <!-- Center: 2.5D Character Model (below main heading) -->
+        <div class="hero-character-wrap" id="hero-character-wrap">
+          <div class="hero-character-aura" id="hero-character-aura" aria-hidden="true"></div>
+          <svg
+            class="hero-character-orbit"
+            viewBox="0 0 800 500"
+            fill="none"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="charOrbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f9a8d4" stop-opacity="0.7" />
+                <stop offset="50%" stop-color="#e9d5ff" stop-opacity="0.26" />
+                <stop offset="100%" stop-color="#93c5fd" stop-opacity="0.6" />
+              </linearGradient>
+            </defs>
+            <ellipse
+              cx="400"
+              cy="255"
+              rx="355"
+              ry="138"
+              transform="rotate(-11 400 255)"
+              stroke="url(#charOrbitGrad)"
+              stroke-width="1.5"
+              stroke-dasharray="7 9"
+            />
+            <circle cx="88" cy="310" r="4.5" fill="#fbcfe8" />
+            <circle cx="712" cy="196" r="4" fill="#bfdbfe" />
+          </svg>
+          <div class="hero-character-shadow" id="hero-character-shadow" aria-hidden="true"></div>
+
+          <div class="hero-character-plane" id="hero-character-plane">
+            <img
+              src="assets/images/character.png"
+              alt="Swaliya floating in a relaxed pose wearing a pastel pink hoodie and jeans"
+              class="hero-character-img"
+              width="1024"
+              height="571"
+              draggable="false"
+            />
+          </div>
+        </div>
+
+        <!-- Right side: Secondary floating glassmorphism cards, orbital rings & stars -->
+        <div class="hero-decor hero-decor-right" aria-hidden="true">
+          <div class="hero-orbit-system" data-depth="24">
+            <div class="orbit-ring orbit-ring-outer">
+              <span class="orbit-node orbit-node-pink"></span>
+            </div>
+            <div class="orbit-ring orbit-ring-inner">
+              <span class="orbit-node orbit-node-blue"></span>
+            </div>
+            <div class="orbit-core">
+              <svg class="star-svg" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <div class="glass-card hero-right-card hero-right-card--1" data-depth="28">
+            <span class="right-card-kicker">
+              <span class="glass-dot"></span>
+              Currently Building
+            </span>
+            <p class="right-card-text">Full-Stack Projects</p>
+          </div>
+
+          <div class="glass-card hero-right-card hero-right-card--2" data-depth="20">
+            <span class="right-card-kicker">Exploring</span>
+            <p class="right-card-text">AI-powered Applications</p>
+          </div>
+
+          <div class="glass-card hero-right-card hero-right-card--3" data-depth="32">
+            <span class="right-card-kicker">Technologies</span>
+            <div class="right-card-tags">
+              <span>React</span>
+              <span>JavaScript</span>
+              <span>Node.js</span>
+              <span>C++</span>
+            </div>
+          </div>
+
+          <div class="star-cluster" data-depth="16">
+            <svg class="star-svg star-sm" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z"
+                fill="currentColor"
+              />
+            </svg>
+            <svg class="star-svg star-xs" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 2L14.3 9.7L22 12L14.3 14.3L12 22L9.7 14.3L2 12L9.7 9.7L12 2Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll-down indicator -->
+      <a href="#about" class="hero-scroll-cue" aria-label="Scroll to introduction section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- About Section: Scroll-Driven Storytelling -->
+    <section
+      id="about"
+      class="story-section"
+      aria-label="Interactive story about Swaliya"
+    >
+      <div class="story-sticky">
+        <!-- Dreamy transition sky & atmospheric glows -->
+        <div class="story-backdrop" aria-hidden="true">
+          <div class="story-nebula story-nebula-pink"></div>
+          <div class="story-nebula story-nebula-lavender"></div>
+        </div>
+
+        <!-- Scroll-reactive particles & light trails canvas -->
+        <canvas id="story-particles" class="story-particles" aria-hidden="true"></canvas>
+
+        <div class="story-container">
+          <!-- Left / Foreground: Progressive Storytelling Stages -->
+          <div class="story-narrative">
+            <!-- Stage 2: Meet Me -->
+            <article class="story-stage" data-stage="meet">
+              <span class="story-eyebrow">01 · About Me</span>
+              <h2 class="story-heading">A little about me...</h2>
+              <div class="story-glass-panel">
+                <p class="story-lead" data-step="0">
+                  I'm Swaliya Sajid Mujawar — a second-year B.Tech CSE student at D.K.T.E.
+                </p>
+                <p class="story-body" data-step="1">
+                  With an 8.20 SGPA in First Year Semester 2 (expected graduation: 2029), I build
+                  frontend applications with React and am actively exploring backend development,
+                  databases, Python, and practical AI integration.
+                </p>
+                <p class="story-body" data-step="2">
+                  Beyond coursework, I founded and manage a college Web Development WhatsApp
+                  community supporting 50+ students, and enjoy hackathons and collaborative builds.
+                </p>
+              </div>
+            </article>
+
+            <!-- Stage 3: What I Do -->
+            <article class="story-stage" data-stage="skills">
+              <span class="story-eyebrow">02 · Focus Areas</span>
+              <h2 class="story-heading">Building &amp; learning across the stack</h2>
+              <div class="story-skills-grid">
+                <div class="story-skill-card" data-card="0">
+                  <div class="story-card-top">
+                    <h3>Frontend</h3>
+                    <span class="story-chip">Intermediate</span>
+                  </div>
+                  <div class="story-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React.js</span>
+                    <span>Tailwind CSS</span>
+                    <span>Vite</span>
+                  </div>
+                </div>
+
+                <div class="story-skill-card" data-card="1">
+                  <div class="story-card-top">
+                    <h3>Backend &amp; Databases</h3>
+                    <span class="story-chip story-chip-learning">Exploring</span>
+                  </div>
+                  <div class="story-tags">
+                    <span class="is-learning">Node.js</span>
+                    <span class="is-learning">Express.js</span>
+                    <span class="is-learning">MongoDB</span>
+                    <span class="is-learning">SQL</span>
+                  </div>
+                </div>
+
+                <div class="story-skill-card" data-card="2">
+                  <div class="story-card-top">
+                    <h3>Languages &amp; DSA</h3>
+                    <span class="story-chip">Intermediate</span>
+                  </div>
+                  <div class="story-tags">
+                    <span>C++</span>
+                    <span>DSA</span>
+                    <span>OOP</span>
+                    <span class="is-learning">Python <small>Learning</small></span>
+                  </div>
+                </div>
+
+                <div class="story-skill-card" data-card="3">
+                  <div class="story-card-top">
+                    <h3>AI &amp; Tools</h3>
+                    <span class="story-chip story-chip-learning">Exploring</span>
+                  </div>
+                  <div class="story-tags">
+                    <span>Prompt Engineering</span>
+                    <span>Git &amp; GitHub</span>
+                    <span class="is-learning">RAG <small>Exploring</small></span>
+                    <span class="is-learning">Practical AI <small>Learning</small></span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Stage 4: My Current Journey -->
+            <article class="story-stage" data-stage="journey">
+              <span class="story-eyebrow">03 · Career Objective</span>
+              <h2 class="story-heading">Always learning. Always building.</h2>
+              <p class="story-body story-journey-copy">
+                My current goal is to secure a Full-Stack Developer internship at a product-based
+                company or startup, and grow into an engineer who can independently design, build,
+                debug, and deploy meaningful software products.
+              </p>
+              <ol class="story-timeline">
+                <li class="story-milestone" data-milestone="0">
+                  <span class="milestone-dot"></span>
+                  <div>
+                    <strong>Full-Stack Engineering</strong>
+                    <span>Strengthening React frontends alongside Node.js, Express, MongoDB &amp; SQL</span>
+                  </div>
+                </li>
+                <li class="story-milestone" data-milestone="1">
+                  <span class="milestone-dot"></span>
+                  <div>
+                    <strong>DSA &amp; Problem Solving</strong>
+                    <span>Practicing C++ algorithms and core computer science fundamentals</span>
+                  </div>
+                </li>
+                <li class="story-milestone" data-milestone="2">
+                  <span class="milestone-dot"></span>
+                  <div>
+                    <strong>Practical AI Integration</strong>
+                    <span>Exploring AI-assisted workflows and RAG in real-world user applications</span>
+                  </div>
+                </li>
+              </ol>
+            </article>
+
+            <!-- Stage 5: Transition to Projects -->
+            <article class="story-stage" data-stage="work">
+              <span class="story-eyebrow">04 · My Work</span>
+              <h2 class="story-heading">Turning Ideas Into Reality.</h2>
+              <p class="story-body story-work-copy">
+                Every concept starts as a sketch and grows through hands-on experimentation,
+                iterating on technologies, and building real projects that bring ideas to life.
+              </p>
+              <a href="#projects" class="story-cta">
+                <span>Explore My Projects</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+            </article>
+          </div>
+
+          <!-- Right / Visual Anchor: Exact Supplied Character Artwork -->
+          <div class="story-visual-wrap" id="story-visual-wrap">
+            <div class="story-visual-glow" aria-hidden="true"></div>
+            <div class="story-visual-frame" id="story-visual-frame">
+              <img
+                src="assets/images/about-story.jpg"
+                alt="Swaliya in a dreamy pink and purple cloudscape with glowing light trails and coding elements"
+                class="story-visual-img"
+                width="1024"
+                height="576"
+                draggable="false"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle scroll progress indicator -->
+        <div class="story-progress" aria-hidden="true">
+          <span class="story-progress-track">
+            <span class="story-progress-fill" id="story-progress-fill"></span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills, Education & Fundamentals Section -->
+    <section
+      id="skills"
+      class="skills-hub section"
+      aria-label="Technical skills, education, problem-solving, and languages"
+    >
+      <div class="container skills-hub-shell">
+        <header class="skills-hub-header">
+          <span class="skills-hub-eyebrow">TECHNICAL FOUNDATION</span>
+          <h2 class="skills-hub-heading">
+            Skills &amp; Academic Background
+            <span class="skills-hub-accent" aria-hidden="true"></span>
+          </h2>
+          <p class="skills-hub-lead">
+            Technologies I currently work with alongside areas I am actively learning and exploring
+            as a second-year Computer Science &amp; Engineering student.
+          </p>
+        </header>
+
+        <div class="skills-legend" aria-label="Skill status legend">
+          <span class="legend-item">
+            <span class="legend-dot legend-dot-known"></span>
+            Working Knowledge (Intermediate)
+          </span>
+          <span class="legend-item">
+            <span class="legend-dot legend-dot-learning"></span>
+            Currently Learning / Exploring
+          </span>
+        </div>
+
+        <div class="skills-categories-grid">
+          <article class="skill-category-card">
+            <h3>Programming Languages</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">C++</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill skill-pill--learning">Python <small>Currently Learning</small></span>
+            </div>
+          </article>
+
+          <article class="skill-category-card">
+            <h3>Frontend Development</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">React.js</span>
+              <span class="skill-pill">Tailwind CSS</span>
+              <span class="skill-pill">Vite</span>
+            </div>
+          </article>
+
+          <article class="skill-category-card">
+            <h3>Backend Development</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express.js</span>
+            </div>
+          </article>
+
+          <article class="skill-category-card">
+            <h3>Databases</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">MongoDB</span>
+              <span class="skill-pill">SQL</span>
+            </div>
+          </article>
+
+          <article class="skill-category-card">
+            <h3>Tools</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">Antigravity</span>
+              <span class="skill-pill">ChatGPT</span>
+            </div>
+          </article>
+
+          <article class="skill-category-card">
+            <h3>CS Fundamentals</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Data Structures &amp; Algorithms</span>
+              <span class="skill-pill">Problem Solving</span>
+              <span class="skill-pill">Object-Oriented Programming</span>
+            </div>
+          </article>
+
+          <article class="skill-category-card skill-category-card--wide">
+            <h3>AI &amp; Emerging Technologies</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Prompt Engineering</span>
+              <span class="skill-pill">AI-assisted Development</span>
+              <span class="skill-pill">AI Tools</span>
+              <span class="skill-pill skill-pill--learning">
+                Retrieval-Augmented Generation (RAG) <small>Exploring</small>
+              </span>
+              <span class="skill-pill skill-pill--learning">
+                Practical AI Integration <small>Learning</small>
+              </span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Education, Coding & Problem Solving, and Languages -->
+        <div class="profile-meta-grid">
+          <article class="profile-meta-card profile-meta-card--edu">
+            <span class="meta-kicker">Education</span>
+            <h3>Dattajirao Kadam Textile and Engineering Institute (D.K.T.E.)</h3>
+            <p class="meta-sub">Bachelor of Technology — Computer Science and Engineering</p>
+            <dl class="meta-facts">
+              <div>
+                <dt>Current Year</dt>
+                <dd>Second Year</dd>
+              </div>
+              <div>
+                <dt>Expected Graduation</dt>
+                <dd>2029</dd>
+              </div>
+              <div>
+                <dt>Latest Performance</dt>
+                <dd>8.20 SGPA (First Year, Semester 2)</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="profile-meta-card">
+            <span class="meta-kicker">Coding &amp; Problem-Solving</span>
+            <h3>Algorithmic Practice</h3>
+            <dl class="meta-facts">
+              <div>
+                <dt>Primary DSA Language</dt>
+                <dd>C++</dd>
+              </div>
+              <div>
+                <dt>Current DSA Level</dt>
+                <dd>Intermediate</dd>
+              </div>
+              <div>
+                <dt>Problems Solved</dt>
+                <dd>~20 coding problems across platforms</dd>
+              </div>
+            </dl>
+            <p class="meta-note">
+              Focused on strengthening problem-solving and algorithmic thinking step by step.
+            </p>
+          </article>
+
+          <article class="profile-meta-card">
+            <span class="meta-kicker">Languages</span>
+            <h3>Communication</h3>
+            <ul class="language-list">
+              <li><strong>English</strong><span>Intermediate</span></li>
+              <li><strong>Hindi</strong><span>Conversational</span></li>
+              <li><strong>Marathi</strong><span>Conversational</span></li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- GitHub Coding Consistency Showcase -->
+        <article class="github-consistency-card" aria-label="GitHub coding consistency">
+          <div class="github-consistency-info">
+            <span class="meta-kicker">Coding Consistency</span>
+            <h3>Regular GitHub Contributions</h3>
+            <p>
+              Maintaining steady coding and commit activity across full-stack practice, C++ DSA
+              repositories, and hackathon builds (Jul–Nov contribution snapshot).
+            </p>
+            <a
+              href="https://github.com/mujawarswaliya483-sys"
+              id="skills-github-link"
+              class="milestone-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View GitHub Profile &rarr;
+            </a>
+          </div>
+          <div class="github-consistency-visual">
+            <img
+              src="assets/images/github-contributions.jpg"
+              alt="Swaliya Mujawar GitHub contribution activity heatmap from July to November"
+              loading="lazy"
+            />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+      <div class="projects-ambient" aria-hidden="true">
+        <div class="projects-orb projects-orb-one"></div>
+        <div class="projects-orb projects-orb-two"></div>
+      </div>
+
+      <div class="container projects-shell">
+        <header class="projects-header">
+          <span class="projects-eyebrow">MY CREATIVE WORKSPACE</span>
+          <h2 class="projects-heading">
+            Things I'm Building.
+            <span class="projects-title-accent" aria-hidden="true"></span>
+          </h2>
+          <p class="projects-lead">
+            Exploring ideas, engineering solutions, and building digital experiences one project at
+            a time.
+          </p>
+        </header>
+
+        <div id="projects-bento" class="projects-bento"></div>
+      </div>
+
+      <!-- Project Details & Demo Video Modal -->
+      <div
+        id="project-modal"
+        class="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="project-modal-title"
+        hidden
+      >
+        <div class="project-modal-backdrop" data-modal-close></div>
+        <div class="project-modal-dialog" role="document">
+          <button
+            type="button"
+            class="project-modal-close"
+            aria-label="Close project details"
+            data-modal-close
+          >
+            &times;
+          </button>
+          <div id="project-modal-content" class="project-modal-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patents & Intellectual Property Section -->
+    <section
+      id="patents"
+      class="patents section"
+      aria-label="Patents, intellectual property, and 3D model showcase"
+    >
+      <div class="container patents-shell">
+        <header class="patents-header">
+          <span class="patents-eyebrow">INNOVATION &amp; PRODUCT DESIGN</span>
+          <h2 class="patents-heading">
+            Patents &amp; Intellectual Property
+            <span class="patents-title-accent" aria-hidden="true"></span>
+          </h2>
+          <p class="patents-lead">
+            Design innovation and 3D product modeling alongside software engineering. Click any
+            certificate or 3D model view to inspect it in full resolution.
+          </p>
+        </header>
+
+        <div id="patent-showcase" class="patent-showcase"></div>
+      </div>
+
+      <!-- Lightbox Modal for Patent Certificate & 3D Models -->
+      <div
+        id="patent-lightbox"
+        class="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="patent-lightbox-caption"
+        hidden
+      >
+        <div class="project-modal-backdrop" data-patent-close></div>
+        <div class="project-modal-dialog patent-lightbox-dialog" role="document">
+          <button
+            type="button"
+            class="project-modal-close"
+            aria-label="Close enlarged view"
+            data-patent-close
+          >
+            &times;
+          </button>
+          <div id="patent-lightbox-content" class="patent-lightbox-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section
+      id="achievements"
+      class="achievements section"
+      aria-label="Milestones, achievements, and certifications"
+    >
+      <div class="achievements-ambient" aria-hidden="true">
+        <div class="achievements-orb achievements-orb-one"></div>
+        <div class="achievements-orb achievements-orb-two"></div>
+      </div>
+
+      <div class="container achievements-shell">
+        <header class="achievements-header">
+          <span class="achievements-eyebrow">JOURNEY &amp; CREDENTIALS</span>
+          <h2 class="achievements-heading">
+            Milestones &amp; Recognition
+            <span class="achievements-title-accent" aria-hidden="true"></span>
+          </h2>
+          <p class="achievements-lead">
+            Every experience, achievement and learning milestone represents another step in my
+            journey as a developer.
+          </p>
+        </header>
+
+        <!-- Leadership & Community Highlight -->
+        <div class="achievements-block">
+          <div class="achievements-subhead">
+            <h3>Leadership &amp; Community Involvement</h3>
+            <span>Peer mentorship &amp; student developer community</span>
+          </div>
+          <div id="leadership-highlight" class="leadership-highlight"></div>
+        </div>
+
+        <div class="achievements-block">
+          <div class="achievements-subhead">
+            <h3>Achievements &amp; Recognition</h3>
+            <span>Hackathons, competitions &amp; college initiatives</span>
+          </div>
+          <div id="milestones-grid" class="milestones-grid"></div>
+        </div>
+
+        <div class="achievements-block">
+          <div class="achievements-subhead">
+            <h3>Certifications &amp; Learning</h3>
+            <span>Click any certificate card to preview details or verification</span>
+          </div>
+          <div id="certifications-grid" class="certifications-grid"></div>
+        </div>
+      </div>
+
+      <!-- Certificate Preview Modal -->
+      <div
+        id="certificate-modal"
+        class="project-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="certificate-modal-title"
+        hidden
+      >
+        <div class="project-modal-backdrop" data-cert-close></div>
+        <div class="project-modal-dialog" role="document">
+          <button
+            type="button"
+            class="project-modal-close"
+            aria-label="Close certificate preview"
+            data-cert-close
+          >
+            &times;
+          </button>
+          <div id="certificate-modal-content" class="project-modal-content"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="contact-ambient" aria-hidden="true">
+        <div class="contact-orb contact-orb-pink"></div>
+        <div class="contact-orb contact-orb-lavender"></div>
+        <svg class="contact-light-trails" viewBox="0 0 1200 600" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="contactTrailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f472b6" stop-opacity="0" />
+              <stop offset="50%" stop-color="#f9a8d4" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#93c5fd" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <path
+            class="contact-trail-path"
+            d="M-40,420 C240,260 520,500 840,240 C1020,100 1140,180 1260,120"
+            fill="none"
+            stroke="url(#contactTrailGrad)"
+            stroke-width="1.6"
+          />
+          <path
+            class="contact-trail-path contact-trail-path--alt"
+            d="M-40,180 C300,320 640,90 960,340 C1090,440 1180,380 1260,340"
+            fill="none"
+            stroke="url(#contactTrailGrad)"
+            stroke-width="1.2"
+          />
+        </svg>
+      </div>
+
+      <div class="container contact-shell">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <span class="contact-eyebrow">LET'S CONNECT</span>
+            <h2 class="contact-heading">
+              Have an Idea? Let's Make It Happen.
+              <span class="contact-title-accent" aria-hidden="true"></span>
+            </h2>
+            <p class="contact-lead">
+              I'm always interested in connecting with people, exploring opportunities and building
+              meaningful things together.
+            </p>
+
+            <div class="contact-availability">
+              <span class="contact-status-dot" aria-hidden="true"></span>
+              <span>Open to internships &amp; full-stack collaborations</span>
+            </div>
+
+            <div class="contact-direct-list">
+              <div class="contact-direct-card">
+                <div>
+                  <span class="contact-direct-label">Direct Email</span>
+                  <a
+                    href="mailto:mujawarswaliya483@gmail.com"
+                    class="contact-direct-value"
+                    id="contact-email-text"
+                  >
+                    mujawarswaliya483@gmail.com
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  class="contact-copy-btn"
+                  id="copy-email-btn"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-direct-card">
+                <div>
+                  <span class="contact-direct-label">Phone &amp; Location</span>
+                  <a
+                    href="tel:+919270506434"
+                    class="contact-direct-value"
+                    id="contact-phone-link"
+                  >
+                    +91 9270506434
+                  </a>
+                  <span class="contact-location-text" id="contact-location-text">
+                    Jaysingpur, Kolhapur, Maharashtra, India
+                  </span>
+                </div>
+              </div>
+
+              <div class="contact-socials">
+                <a
+                  href="https://github.com/mujawarswaliya483-sys"
+                  id="contact-github-link"
+                  class="contact-social-pill"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub ↗
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/swaliya-mujawar-218519389"
+                  id="contact-linkedin-link"
+                  class="contact-social-pill"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  LinkedIn ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me about your idea, role, or project..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="contact-submit-btn">
+                <span>Send Message</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand-wrap">
+        <a href="#home" class="footer-brand">Swaliya<span>.</span></a>
+        <p class="footer-copy">&copy; <span id="current-year"></span> Swaliya. All rights reserved.</p>
+      </div>
+
+      <ul class="social-links">
+        <li>
+          <a
+            href="https://github.com/mujawarswaliya483-sys"
+            id="footer-github-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/swaliya-mujawar-218519389"
+            id="footer-linkedin-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a href="mailto:mujawarswaliya483@gmail.com" id="footer-email-link">Email</a>
+        </li>
+      </ul>
+
+      <a href="#home" class="footer-top-btn" aria-label="Back to top">
+        <span>Back to top</span>
+        <span aria-hidden="true">&uarr;</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js?v=4"></script>
+  <script src="js/achievements-data.js?v=6"></script>
+  <script src="js/main.js?v=5"></script>
+</body>
+</html>
