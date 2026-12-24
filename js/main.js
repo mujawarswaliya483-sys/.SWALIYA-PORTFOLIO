@@ -84,7 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (contactConfig.resumeUrl) {
         const tempLink = document.createElement("a");
         tempLink.href = contactConfig.resumeUrl;
-        tempLink.download = "Swaliya_Sajid_Mujawar_Resume.pdf";
+        tempLink.download = contactConfig.resumeUrl.split("/").pop() || "Swaliya_Sajid_Mujawar_Resume";
         document.body.appendChild(tempLink);
         tempLink.click();
         tempLink.remove();

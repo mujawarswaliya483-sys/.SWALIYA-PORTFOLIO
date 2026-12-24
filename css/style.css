@@ -1552,6 +1552,46 @@ img {
   grid-column: 1 / -1;
 }
 
+.skill-category-card--highlight {
+  background: linear-gradient(135deg, rgba(244, 114, 182, 0.14), rgba(167, 139, 250, 0.12));
+  border-color: rgba(249, 168, 212, 0.52);
+  box-shadow: 0 14px 36px rgba(15, 8, 32, 0.35), 0 0 24px rgba(244, 114, 182, 0.14);
+}
+
+.skill-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.skill-card-head h3 {
+  margin-bottom: 0;
+}
+
+.skill-focus-badge,
+.skill-roadmap-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+}
+
+.skill-focus-badge {
+  color: #2e1065;
+  background: linear-gradient(135deg, #fbcfe8, #e9d5ff);
+}
+
+.skill-roadmap-badge {
+  color: #fbcfe8;
+  background: rgba(244, 114, 182, 0.16);
+  border: 1px solid rgba(249, 168, 212, 0.38);
+}
+
 .skill-category-card h3 {
   font-size: 1rem;
   font-weight: 700;

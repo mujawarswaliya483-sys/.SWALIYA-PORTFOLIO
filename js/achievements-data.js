@@ -12,8 +12,8 @@ window.PORTFOLIO_CONTACT = {
   phoneHref: "tel:+919270506434",
   githubUrl: "https://github.com/mujawarswaliya483-sys",
   linkedinUrl: "https://www.linkedin.com/in/swaliya-mujawar-218519389",
-  // Place your PDF in assets/resume/Swaliya_Sajid_Mujawar_Resume.pdf and set the path below:
-  resumeUrl: null,
+  // Resume file path in assets/resume/
+  resumeUrl: "assets/resume/Swaliya_Sajid_Mujawar_Resume.docx",
   // Static email delivery endpoint (FormSubmit delivers straight to your email once activated)
   formEndpoint: "https://formsubmit.co/ajax/mujawarswaliya483@gmail.com"
 };
@@ -162,7 +162,7 @@ window.PORTFOLIO_CERTIFICATIONS = [
     issuer: "DKTE HackerRank Campus Crew",
     date: "",
     credentialUrl: null,
-    imageUrl: "assets/images/certificates/build-something-stupid-3rd-prize.jpg",
+    imageUrl: "assets/images/certificates/build-something-stupid-3rd-prize.jpg?v=2",
     notes:
       "Awarded Third Prize for conceptualizing, prompt-engineering, and presenting the AlashiRao humorous opposite-response chatbot."
   }

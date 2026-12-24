@@ -1,5 +1,7 @@
 # Swaliya Sajid Mujawar — Developer Portfolio
 
+**Live Portfolio:** [swaliya-portfolio.vercel.app](https://swaliya-portfolio.vercel.app)
+
 Personal portfolio website for **Swaliya Sajid Mujawar**, a second-year B.Tech Computer Science and Engineering student at **Dattajirao Kadam Textile and Engineering Institute (D.K.T.E.)**, focused on full-stack web development and practical AI-enabled applications.
 
 Built with **HTML5**, **CSS3**, and **Vanilla JavaScript** — zero build step, responsive across desktop, tablet, and mobile, and respectful of `prefers-reduced-motion`.
@@ -89,6 +91,7 @@ Then open **http://localhost:8000** in your browser (or use **Live Server** in V
 
 ## Connect
 
+- **Portfolio**: [swaliya-portfolio.vercel.app](https://swaliya-portfolio.vercel.app)
 - **GitHub**: [github.com/mujawarswaliya483-sys](https://github.com/mujawarswaliya483-sys)
 - **LinkedIn**: [linkedin.com/in/swaliya-mujawar-218519389](https://www.linkedin.com/in/swaliya-mujawar-218519389)
 - **Email**: [mujawarswaliya483@gmail.com](mailto:mujawarswaliya483@gmail.com)
