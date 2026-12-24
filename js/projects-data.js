@@ -18,7 +18,7 @@ window.PORTFOLIO_PROJECTS = [
     githubUrl: "https://github.com/mujawarswaliya483-sys/LUMI",
     liveUrl: null,
     demoVideoUrl: null,
-    previewImage: null,
+    previewImage: "assets/images/projects/lumi-preview.jpg",
     technologies: [
       "React.js",
       "Vite",
@@ -46,7 +46,7 @@ window.PORTFOLIO_PROJECTS = [
         "Component-based frontend built with React.js, Vite, Tailwind CSS, and Lucide React. Currently frontend-only without backend persistence or live production AI APIs.",
       contribution:
         "Developed the frontend-focused application using AI-assisted coding, worked with React components and application structure, and focused on UX and adaptive support routing.",
-      screenshots: []
+      screenshots: ["assets/images/projects/lumi-preview.jpg"]
     }
   },
   {

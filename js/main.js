@@ -856,19 +856,16 @@ function initProjectsSection() {
   };
 
   const buildExternalActions = (project) => {
-    const actions = [];
+    const actions = [
+      `<button type="button" class="project-btn project-btn-secondary" data-view-project="${esc(
+        project.id
+      )}">View Project</button>`
+    ];
     if (project.githubUrl) {
       actions.push(
         `<a class="project-btn project-btn-secondary" href="${esc(
           project.githubUrl
         )}" target="_blank" rel="noopener noreferrer">GitHub</a>`
-      );
-    }
-    if (project.liveUrl) {
-      actions.push(
-        `<a class="project-btn project-btn-secondary" href="${esc(
-          project.liveUrl
-        )}" target="_blank" rel="noopener noreferrer">Live Demo</a>`
       );
     }
     if (project.demoVideoUrl) {
@@ -1017,15 +1014,13 @@ function initProjectsSection() {
     const screenshots = Array.isArray(details.screenshots) ? details.screenshots : [];
 
     const externalModalLinks = [
+      `<button type="button" class="project-btn project-btn-primary" data-view-project="${esc(
+        project.id
+      )}">View Project</button>`,
       project.githubUrl
         ? `<a class="project-btn project-btn-secondary" href="${esc(
             project.githubUrl
           )}" target="_blank" rel="noopener noreferrer">GitHub</a>`
-        : "",
-      project.liveUrl
-        ? `<a class="project-btn project-btn-primary" href="${esc(
-            project.liveUrl
-          )}" target="_blank" rel="noopener noreferrer">Live Website</a>`
         : ""
     ]
       .filter(Boolean)
@@ -1109,7 +1104,44 @@ function initProjectsSection() {
     if (modalContent) modalContent.innerHTML = "";
   };
 
+  let toastTimer = null;
+  const showComingSoonToast = (projectTitle) => {
+    let toast = document.getElementById("project-toast");
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.id = "project-toast";
+      toast.className = "project-toast";
+      toast.setAttribute("role", "status");
+      toast.setAttribute("aria-live", "polite");
+      document.body.appendChild(toast);
+    }
+    toast.innerHTML = `<span class="project-status-dot" aria-hidden="true"></span><span><strong>Coming Soon:</strong> ${esc(
+      projectTitle
+    )} is not deployed yet.</span>`;
+    toast.classList.add("is-visible");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => {
+      toast.classList.remove("is-visible");
+    }, 3400);
+  };
+
+  const handleViewProject = (projectId) => {
+    const project = projects.find((p) => p.id === projectId);
+    if (!project) return;
+    const url = typeof project.liveUrl === "string" ? project.liveUrl.trim() : "";
+    if (url && /^https?:\/\//i.test(url)) {
+      window.open(url, "_blank", "noopener,noreferrer");
+    } else {
+      showComingSoonToast(project.title);
+    }
+  };
+
   document.getElementById("projects")?.addEventListener("click", (event) => {
+    const viewTrigger = event.target.closest("[data-view-project]");
+    if (viewTrigger) {
+      handleViewProject(viewTrigger.dataset.viewProject);
+      return;
+    }
     const trigger = event.target.closest("[data-open-project]");
     if (trigger) {
       openModal(trigger.dataset.openProject, trigger.dataset.focusVideo === "true");
